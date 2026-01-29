@@ -1,0 +1,19 @@
+@font-face {
+    font-family: abc;
+    src: url(./asset/BebasNeue-Regular.ttf);
+}
+
+
+body{
+    font-family:"Playfair Display", serif; ;
+}
+.inbuilt{
+    font-family: cursive;
+}
+.smile{
+    font-size: 300px;
+}
+.MC{
+    font-size: 200px;
+    color: burlywood;
+}

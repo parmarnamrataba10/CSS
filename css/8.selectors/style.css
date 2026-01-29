@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    border: 1px dashed black;
+    height: 50px;
+    width: 50px;
+}
+.big{
+    height: 200px;
+    width: 200px;
+
+}
+.small{
+    height: 100px;
+    width: 100px;
+}
+.parent{
+    height: 200px;
+    width: 200px;
+    border: 2px dotted black;
+}
+.parent p{
+    color: cornflowerblue;
+}
+div{
+    color: blueviolet;
+}
+div>p{
+    color: aqua;
+}
+div,p{
+    color: crimson;
+}
+#h1{
+    color: darkgreen;
+}
+ul li::first-letter{
+    color: fuchsia;
+    font-size: 50px;
+}
+ul li:first-child{
+    color: indigo;
+    font-size: 30px;
+    font-family: cursive;
+}
+ul li:last-child{
+    color: brown;
+    font-size: 20px;
+    font-family: fantasy;
+}
+ul li:nth-child(3){
+    font-size: 50px;
+    font-family: monospace;
+}
+
+ul li:nth-last-child(2){
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    color: crimson;
+}
+
+.para::first-line{
+    color: aqua;
+}
+.h1::selection{
+    color: blueviolet;
+
+}
+

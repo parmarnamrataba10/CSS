@@ -1,0 +1,36 @@
+
+.span{
+    color: brown;
+}
+
+span{
+    display: block;
+    border: 2px solid black;
+    height: 150px;
+    width: 150px;
+    
+}
+div{
+    display: inline-block;
+    border:2px solid black;
+    height: 150px;
+    width: 150px; 
+}
+.none{
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    /*display:none;*/
+
+}
+.hidden{
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    /*visibility: hidden;*/
+}
+.apple{
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+}

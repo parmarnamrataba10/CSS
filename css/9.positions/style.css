@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 700vh;
+}
+.container{
+    margin: center;
+    height: 900px;
+    width: 800px;
+    border: 2px solid black;
+    color: brown;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    border: solid black;
+    color: aqua;
+}
+.skyblue{
+    background-color: skyblue;
+    position: static;
+    top: 50px;
+    left: 50px;
+
+}
+.red{
+    background-color: red;
+    position:relative ;
+    bottom: 50px;
+    left: 50px;
+
+}
+.pink{
+    background-color: pink;
+    position: absolute;
+    right: 200px;
+    left: 200px;
+}
+.green{
+    background-color: green;
+    position: fixed;
+    bottom: 50px;
+    left: 50px;
+}
+.violet{
+    background-color: violet;
+    position: sticky;
+    top: 200px;
+    right: 200px;
+
+}

@@ -1,0 +1,22 @@
+.text{
+    text-align: center;
+}
+.linear{
+    background-image: linear-gradient(red,yellow);
+    height: 200px;
+    width: 200px;
+}
+.radial{
+    background-image: radial-gradient(pink,skyblue);
+    height: 200px;
+    width:200px;
+}
+.conic{
+    background-image:conic-gradient(blue,skyblue);
+    height: 200px;
+    width:200px;
+}
+.rainbow{
+    background-image:linear-gradient(red,orange,yellow,green,blue,indigo,violet);
+    height: 200px;
+}

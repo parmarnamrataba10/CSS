@@ -1,0 +1,41 @@
+.heading
+{
+    font-size: 100px;
+}
+.para{
+    font-weight: 100;
+}
+.paragraph{
+    font-family: cursive;
+}
+.center{
+    text-align: center;
+}
+.start{
+    text-align:start;
+}
+.end{
+    text-align: end;
+}
+.letter{
+    letter-spacing: 20px;
+}
+.paras{
+    word-spacing: 50px;
+}
+.capital{
+    text-transform: uppercase;
+}
+.small{
+    text-transform: lowercase;
+}
+.cap{
+    text-transform: capitalize;
+}
+.link{
+    text-decoration: none;
+    list-style: none;
+}
+.heading2{
+    color: blueviolet;
+}

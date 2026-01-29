@@ -1,0 +1,28 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.text::before{
+content: "😎";    
+font-size: 20px;
+}
+.btn{
+    height: 50px;
+    width: 100px;
+    background-color: aquamarine;
+    border-radius: 20px;
+    border: none;
+    position: relative;
+}
+.btn::after{
+    content: "New";
+    height: 30px;
+    width: 30px;
+    background-color: brown;
+    border-radius:10px ;
+    position: absolute;
+    top: -5px;
+    font-size: large;
+}

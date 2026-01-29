@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+    
+}
+.box{
+    background-color:hotpink;
+    height: 500px;
+    width: 500px;
+    border: dashed;
+    padding:40px;
+    margin :30px;
+
+}
